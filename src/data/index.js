@@ -8,8 +8,7 @@ export const personal = {
   phone: '+91-7093365129',
   linkedin: 'https://www.linkedin.com/in/khadarbasha-s/',
   github: 'https://github.com/khadarbasha-s',
-  // Place Khadar_CV.pdf in /public and update this path
-  resume: `${import.meta.env.BASE_URL}Khadar_CV.pdf`,
+  resume: 'https://drive.google.com/uc?export=download&id=1Gc6M88qB5CyHi51_EXbUYMKudMXkCL7o',
   location: 'Bengaluru, India',
   stats: [
     { value: '2+',   label: 'Years Experience' },
